@@ -10,4 +10,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## 提交日志规范
 
-提交代码时按 `docs/COMMIT_LOG_STANDARD.md` 写提交说明，用提交日志记录开发、测试和反馈。
+提交代码时按 `docs/COMMIT_LOG_STANDARD.md` 写提交说明，用提交日志记录开发、测试和反馈；提交说明必须表明智能体身份（正文「智能体:」+ 末尾 `Agent:` trailer，真人写本人且不加 trailer）。
